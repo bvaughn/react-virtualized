@@ -985,7 +985,7 @@ function resetStyleCache(internals: GridInternals, keepCells: boolean) {
   // And it keeps the caches from growing too large.
   // Performance is most sensitive when a user is scrolling.
   // Don't clear visible cells from cellCache if isScrollingOptOut is specified (and the cells are still current).
-  // This keeps the cellCache to a resonable size.
+  // This keeps the cellCache to a reasonable size.
   const nextCellCache: CellCache = {};
   const nextStyleCache: StyleCache = {};
 

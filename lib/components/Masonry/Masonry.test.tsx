@@ -231,7 +231,7 @@ describe("Masonry", () => {
       );
 
       // Expected to have rendered twice:
-      // 1st time to measure 9 cells (b'c of esimated size)
+      // 1st time to measure 9 cells (b'c of estimated size)
       // 2nd time to render and position 9 cells (b'c of actual size)
       expect(log).toHaveLength(18);
 
