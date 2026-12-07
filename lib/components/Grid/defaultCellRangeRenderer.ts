@@ -32,7 +32,7 @@ export function defaultCellRangeRenderer({
 }: CellRangeRendererParams): ReactElement[] {
   const renderedCells: ReactElement[] = [];
 
-  // Browsers have native size limits for elements (eg Chrome 33M pixels, IE 1.5M pixes).
+  // Browsers have native size limits for elements (eg Chrome 33M pixels, IE 1.5M pixels).
   // User cannot scroll beyond these size limitations.
   // In order to work around this, ScalingCellSizeAndPositionManager compresses offsets.
   // We should never cache styles for compressed offsets though as this can lead to bugs.
