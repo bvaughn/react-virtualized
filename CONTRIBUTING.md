@@ -128,6 +128,12 @@ Follow this process if you'd like your work considered for inclusion in the proj
 
 **IMPORTANT**: By submitting a patch, you agree to allow the project owner to license your work under the same license as that used by this project (MIT).
 
+### Bug fixes need a real-world case
+
+Please only send fixes for problems that you or someone else has actually run into. Every extra guard or edge case is code I have to maintain, so "this could theoretically happen" usually isn't enough. If you found something by inspection and think it matters, open an issue first and explain who would realistically hit it.
+
+PRs without this may be closed without detailed review.
+
 <a name="running-local-demo"></a>
 
 ## Running Local Demo
