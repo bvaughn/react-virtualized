@@ -1758,7 +1758,7 @@
       {
         "id": "containerRole",
         "title": "containerRole",
-        "text": "ARIA role for the inner cell-container."
+        "text": "ARIA role for the inner container of the rows.\nThe default lets the rows belong to the rowgroup around them."
       },
       {
         "id": "containerStyle",

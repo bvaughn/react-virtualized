@@ -1879,6 +1879,24 @@ describe("Table", () => {
       expect(grid.getAttribute("role")).toEqual("rowgroup");
     });
 
+    it("should not nest the rows in another row (#1647)", () => {
+      const rendered = findDOMNode(render(getMarkup()));
+      const row = rendered.querySelector<HTMLElement>(
+        ".ReactVirtualized__Table__row"
+      )!;
+      expect(row.parentElement!.getAttribute("role")).toEqual("presentation");
+    });
+
+    it("should support the containerRole prop", () => {
+      const rendered = findDOMNode(
+        render(getMarkup({ containerRole: "none" }))
+      );
+      const row = rendered.querySelector<HTMLElement>(
+        ".ReactVirtualized__Table__row"
+      )!;
+      expect(row.parentElement!.getAttribute("role")).toEqual("none");
+    });
+
     it("should set aria role on a row", () => {
       const rendered = findDOMNode(render(getMarkup()));
       const row = rendered.querySelector<HTMLElement>(

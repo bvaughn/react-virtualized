@@ -1615,11 +1615,6 @@ The easiest way to override it is to decorate <code>defaultCellRangeRenderer</co
 </td>
     </tr>
     <tr>
-      <td>containerRole</td>
-      <td><p>ARIA role for the inner cell-container.</p>
-</td>
-    </tr>
-    <tr>
       <td>containerStyle</td>
       <td><p>Optional custom inline style to attach to inner cell-container element.</p>
 </td>
@@ -1673,6 +1668,12 @@ so components that wrap <code>Column</code> (e.g. <code>const MyColumn = (props:
     <tr>
       <td>className</td>
       <td><p>Optional custom CSS class name to attach to root <code>Table</code> element.</p>
+</td>
+    </tr>
+    <tr>
+      <td>containerRole</td>
+      <td><p>ARIA role for the inner container of the rows.
+The default lets the rows belong to the <code>rowgroup</code> around them.</p>
 </td>
     </tr>
     <tr>
