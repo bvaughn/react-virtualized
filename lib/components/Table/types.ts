@@ -256,6 +256,13 @@ type TableOwnProps = {
   className?: string;
 
   /**
+   * ARIA role for the inner container of the rows.
+   * The default lets the rows belong to the `rowgroup` around them.
+   * @default "presentation"
+   */
+  containerRole?: string;
+
+  /**
    * If `CellMeasurer` is used to measure this Table's cells, this should be a pointer to its `CellMeasurerCache`.
    * It is passed through to the inner `Grid`.
    */

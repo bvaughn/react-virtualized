@@ -36,16 +36,6 @@
       "name": "containerProps",
       "required": false
     },
-    "containerRole": {
-      "description": [
-        {
-          "content": "<p>ARIA role for the inner cell-container.</p>\n"
-        }
-      ],
-      "html": "<div><span class=\"tok-variableName\"><span class=\"tok-propertyName\">containerRole</span></span><span class=\"tok-operator\">?</span><span class=\"tok-punctuation\">:</span><span class=\"\"> </span><span class=\"tok-variableName\">string</span><span class=\"\"> </span><span class=\"tok-operator\">=</span><span class=\"\"> </span><span class=\"tok-string\">\"row\"</span></div>",
-      "name": "containerRole",
-      "required": false
-    },
     "containerStyle": {
       "description": [
         {
@@ -140,6 +130,16 @@
       ],
       "html": "<div><span class=\"tok-variableName\"><span class=\"tok-propertyName\">className</span></span><span class=\"tok-operator\">?</span><span class=\"tok-punctuation\">:</span><span class=\"\"> </span><span class=\"tok-variableName\">string</span></div>",
       "name": "className",
+      "required": false
+    },
+    "containerRole": {
+      "description": [
+        {
+          "content": "<p>ARIA role for the inner container of the rows.\nThe default lets the rows belong to the <code>rowgroup</code> around them.</p>\n"
+        }
+      ],
+      "html": "<div><span class=\"tok-variableName\"><span class=\"tok-propertyName\">containerRole</span></span><span class=\"tok-operator\">?</span><span class=\"tok-punctuation\">:</span><span class=\"\"> </span><span class=\"tok-variableName\">string</span><span class=\"\"> </span><span class=\"tok-operator\">=</span><span class=\"\"> </span><span class=\"tok-string\">\"presentation\"</span></div>",
+      "name": "containerRole",
       "required": false
     },
     "deferredMeasurementCache": {

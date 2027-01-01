@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 10.0.3
+
+- `Table` rows are no longer nested in a second `role="row"` element (which accessibility checkers flag): the rows' container gets `role="presentation"` (as in `List`) unless a `containerRole` is passed ([#1647](https://github.com/bvaughn/react-virtualized/issues/1647)). A custom `rowRenderer` that doesn't decorate `defaultTableRowRenderer` should set `role="row"` on its row element ([thejesh23](https://github.com/thejesh23) - [#1906](https://github.com/bvaughn/react-virtualized/pull/1906)).
+
 ##### 10.0.2
 
 - The ES build no longer imports `dom-helpers/scrollbarSize`, which webpack 5 and Node's ESM loader could not resolve (it is a directory import without a file extension). The scrollbar size is now measured by react-virtualized itself, and `dom-helpers` is no longer a dependency ([gkapsalakis](https://github.com/gkapsalakis) - [#1903](https://github.com/bvaughn/react-virtualized/issues/1903)).

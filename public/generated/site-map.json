@@ -1758,7 +1758,7 @@
       {
         "id": "containerRole",
         "title": "containerRole",
-        "text": "ARIA role for the inner cell-container."
+        "text": "ARIA role for the inner container of the rows.\nThe default lets the rows belong to the rowgroup around them."
       },
       {
         "id": "containerStyle",
@@ -1959,7 +1959,7 @@
   {
     "path": "/table/row-renderers",
     "section": "Table",
-    "text": "For more control than rowClassName and rowStyle offer, Table accepts a rowRenderer and a headerRowRenderer. These are advanced properties, useful when you need additional hooks into Table (e.g. integrating with a drag-and-drop library like react-sortable-hoc) or need to render additional UI elements. The easiest way to override them is to decorate the default implementations, defaultTableRowRenderer and defaultTableHeaderRowRenderer, or to fork them. Click a row below to select it: A headerRowRenderer is passed the header row className, style, and the rendered columns. A rowRenderer is passed the same values plus the row index, key, rowData, isScrolling, and the onRowClick, onRowDoubleClick, onRowMouseOut, onRowMouseOver, and onRowRightClick handlers. A custom row renderer must apply the style it is passed to the row element; it positions the row within the table.",
+    "text": "For more control than rowClassName and rowStyle offer, Table accepts a rowRenderer and a headerRowRenderer. These are advanced properties, useful when you need additional hooks into Table (e.g. integrating with a drag-and-drop library like react-sortable-hoc) or need to render additional UI elements. The easiest way to override them is to decorate the default implementations, defaultTableRowRenderer and defaultTableHeaderRowRenderer, or to fork them. Click a row below to select it: A headerRowRenderer is passed the header row className, style, and the rendered columns. A rowRenderer is passed the same values plus the row index, key, rowData, isScrolling, and the onRowClick, onRowDoubleClick, onRowMouseOut, onRowMouseOver, and onRowRightClick handlers. A custom row renderer must apply the style it is passed to the row element; it positions the row within the table. It should also set role=\"row\" on that element, so assistive technology can associate cells with their row.",
     "title": "Custom rows"
   },
   {

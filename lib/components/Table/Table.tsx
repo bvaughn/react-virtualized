@@ -230,6 +230,7 @@ export const Table = /* @__PURE__ */ memo(
         "aria-labelledby": ariaLabelledBy,
         children,
         className,
+        containerRole = defaultTableProps.containerRole,
         disableHeader = defaultTableProps.disableHeader,
         estimatedRowSize = defaultTableProps.estimatedRowSize,
         gridClassName,
@@ -579,6 +580,7 @@ export const Table = /* @__PURE__ */ memo(
       const gridProps = {
         ...props,
         "aria-readonly": null,
+        containerRole,
         estimatedRowSize,
         overscanIndicesGetter,
         overscanRowCount,

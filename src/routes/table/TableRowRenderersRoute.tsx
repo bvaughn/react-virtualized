@@ -48,7 +48,9 @@ export default function TableRowRenderersRoute() {
       </div>
       <Callout intent="warning">
         A custom row renderer must apply the <code>style</code> it is passed to
-        the row element; it positions the row within the table.
+        the row element; it positions the row within the table. It should also
+        set <code>role="row"</code> on that element, so assistive technology can
+        associate cells with their row.
       </Callout>
     </Box>
   );

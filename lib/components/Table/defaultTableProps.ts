@@ -4,6 +4,7 @@ import { defaultRowRenderer } from "./defaultRowRenderer";
 import type { TableProps } from "./types";
 
 type DefaultedPropKeys =
+  | "containerRole"
   | "disableHeader"
   | "estimatedRowSize"
   | "headerHeight"
@@ -25,6 +26,7 @@ type DefaultedPropKeys =
 export const defaultTableProps: Readonly<
   Required<Pick<TableProps, DefaultedPropKeys>>
 > = /* @__PURE__ */ Object.freeze({
+  containerRole: "presentation",
   disableHeader: false,
   estimatedRowSize: 30,
   headerHeight: 0,
